@@ -1,4 +1,4 @@
-/># PecasAutomotivas: An Advanced Automotive Parts E-Commerce Platform 🚗⚙️
+# PecasAutomotivas: An Advanced Automotive Parts E-Commerce Platform 🚗⚙️
 
 Welcome to **PecasAutomotivas**, a scalable and feature-rich e-commerce solution tailored for the automotive parts industry. Built with Java Enterprise technologies, this project provides a real-world example of designing, building, and managing a robust online store.
 
